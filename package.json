@@ -1,0 +1,19 @@
+{
+  "name": "code-style-exercise",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "2.4.0",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "format": "biome format --write src/",
+    "lint": "biome lint src/",
+    "check": "biome check src/",
+    "fix": "biome check --write --unsafe src/"
+  }
+}
